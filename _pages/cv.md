@@ -32,7 +32,7 @@ Work experience
   
 Skills
 ======
-* Modelization of physical systems (thermic and electromagnetic)
+* Modelization of physical systems: thermic and electromagnetic models
 * Lab Experience
   * Helium-4 crysostat usage
   * Nanofabrication: SEM usage, lithography, Niobium RF-sputtering
@@ -44,11 +44,10 @@ Skills
   * SQL
   * CSS/HTML
 * Teaching
-  * Pedagogical skills
-  * Synthesizing skills
-  * Presentation skills
-  * Planification skills
-  * Writing skills
+  * Presentation and pedagogical skills
+  * Writing and synthesizing skills
+  * Planification and collaboration skills
+  * Work with a younger public (teens)
 * Arts
   * Illustration
   * Concept Art
