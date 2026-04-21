@@ -11,37 +11,54 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* M.Sc. in Condensed Matter Physics, University of Liège, 2020-2022 · Magna Cum Laude
+* B.Sc. in Physics, University of Liège, 2017-2020 · Magna Cum Laude
+* Certification in Visual Arts, Fine Arts School of Namur, 2018-2021
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* From October 2023: Software and R&D engineer
+  * Drever International – SMS Group
+  * Job Description: Project-oriented work consisting in the integration of customer solutions to a base automation software, on-site commissioning of said software, and continuous development of standard product.
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* Aug. 2022 to July 2023: Math and physics teacher
+  * Saint-Lambert Collège, Herstal
+  * High School teacher
+  * Job Description: Teaching of math and science at high school level students and classes preparation
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+* Fall 2019: Student Instructor
+  * University of Liège
+  * Job Description: Supervisation of undergraduate students laboratory sessions
   
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Modelization of physical systems (thermic and electromagnetic)
+* Lab Experience
+  * Helium-4 crysostat usage
+  * Nanofabrication: SEM usage, lithography, Niobium RF-sputtering
+  * 4-points measurements on nano-scale devices
+  * Experience with superconductive devices and magnetic measurements
+* Programmation with and without AI assistance
+  * C/C++
+  * Pyhton
+  * SQL
+  * CSS/HTML
+* Teaching
+  * Pedagogical skills
+  * Synthesizing skills
+  * Presentation skills
+  * Planification skills
+  * Writing skills
+* Arts
+  * Illustration
+  * Concept Art
+  * Digital Design
+* Languages
+  * French – native-speaker
+  * English – fluent
+  * Chinese – Debutant learner (A1)
 
-Publications
+<!---Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
@@ -51,7 +68,7 @@ Talks
 ======
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
+  {% endfor %}</ul> --->
   
 Teaching
 ======
